@@ -1,0 +1,14 @@
+{
+  "name": "ssl-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Certbot SSL certificate monitoring, renewal and priority-based email alerts",
+  "main": "app/index.js",
+  "scripts": {
+    "start": "node app/index.js",
+    "check": "node app/index.js --now"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

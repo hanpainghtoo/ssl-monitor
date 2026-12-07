@@ -1,0 +1,10 @@
+[Unit]
+Description=Certbot SSL Certificate Monitoring
+After=network-online.target postfix.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+EnvironmentFile=/opt/ssl-monitor/.env
+ExecStart=/usr/bin/node /opt/ssl-monitor/app/index.js
